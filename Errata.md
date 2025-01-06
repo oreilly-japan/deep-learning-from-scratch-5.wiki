@@ -19,7 +19,7 @@
 |ステップ8 P.206 最下行 |「8.4.2 ELBOの近似解」 |「8.5.2 ELBOの近似解」 |
 |ステップ9 P.218 L.3  |内部では、図9-8の処理を行う         |内部では、図9-9の処理を行う         |
 |ステップ10 P.253 L.9 |`t = pos_encoding(timesteps, self.time_dim)` |`t = pos_encoding(timesteps, self.time_embed_dim)` |
-|付録A P.271 図A-2    |![誤](https://github.com/user-attachments/assets/655a3616-6437-4f4b-8a1c-82d372813788) |![正](https://github.com/user-attachments/assets/4c738523-87f9-470a-96da-30ecd3efffe2) |
+|付録A P.271 図A-2    |![誤](https://github.com/user-attachments/assets/655a3616-6437-4f4b-8a1c-82d372813788) |![正](https://github.com/user-attachments/assets/ca968d80-b5c9-45c2-8e6f-ee1c81ad03c1) |
 |付録C P.289 L.6      |`eps`                               |`eps = torch.randn_like(sigma)`     |
 
 <!--
